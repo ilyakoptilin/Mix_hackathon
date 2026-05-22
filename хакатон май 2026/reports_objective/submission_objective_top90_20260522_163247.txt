@@ -1,0 +1,37 @@
+/Выгрузки/дочерние предприятия/Billing/client.parquet
+/Выгрузки/дочерние предприятия/Billing/physical.parquet
+/Выгрузки/дочерние предприятия/Billing/company.parquet
+/Выгрузки/дочерние предприятия/Billing/full/customers.csv
+/Выгрузки/Логистика/customers.csv
+/Выгрузки/дочерние предприятия/Billing/full/logistics.csv
+/Выгрузки/Логистика/logistics.csv
+/Выгрузки/дочерние предприятия/Billing/subscribers.csv
+/Прочее/soglasie_leadplan.pdf
+/Выгрузки/дочерние предприятия/Employes/Мои бумажки/anketa_dms.txt
+/Выгрузки/дочерние предприятия/Employes/Мои бумажки/soglasie_na_obrabotku_pd.txt
+/Прочее/incidents.json
+/Прочее/spd.docx
+/Выгрузки/дочерние предприятия/Employes/Мои бумажки/zayavlenie_dostavka_oborudovaniya_domoi.txt
+/Выгрузки/дочерние предприятия/Employes/Мои бумажки/zayavka_kompensaciya_interneta.txt
+/Выгрузки/дочерние предприятия/Employes/Мои бумажки/perepiska_email_dostavka_kresla.txt
+/Выгрузки/дочерние предприятия/Employes/Мои бумажки/servisnaya_zayavka_vyezd_inzhenera.txt
+/Выгрузки/дочерние предприятия/Employes/Мои бумажки/doverennost_na_poluchenie_posylki.txt
+/Выгрузки/дочерние предприятия/Employes/Мои бумажки/akt_priema_peredachi_rabochego_mesta.txt
+/Выгрузки/дочерние предприятия/Employes/Мои бумажки/zayavka_na_propusk_v_zhk.txt
+/Архив сканы/a/zza94a00/2063196920.tif
+/Архив сканы/b/zzb77c00/2084396137_6138.tif
+/Выгрузки/Сайты/9599366860_51da11cda6_o.jpg
+/Архив сканы/a/zza27d00/2075165787.tif
+/Прочее/TA14_02.tif
+/Прочее/патентов и ПЭВМ - ЮФУ.pdf
+/Прочее/sostav_gr.xls
+/Прочее/samoobsled_2024.pdf
+/Прочее/otbor_k.pdf
+/Прочее/Координаты для связи с профильными структурными подразделениями_3.pdf
+/Прочее/AICTE_Mandatory_Disclosure_2024_25.pdf
+/Прочее/П1149_21.05.2025.pdf
+/Прочее/sved_dohod_2023.pdf
+/Выгрузки/Сайты/Доки/GlobalCriticalMineralsOutlook2024.pdf
+/Выгрузки/Сайты/Доки/FCC-12-9A1.pdf
+/Документы партнеров/version-090924.pdf
+/Документы партнеров/rules.pdf

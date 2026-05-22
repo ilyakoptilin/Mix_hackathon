@@ -1,0 +1,120 @@
+/Прочее/патентов и ПЭВМ - ЮФУ.pdf
+/Выгрузки/дочерние предприятия/Billing/client.parquet
+/Выгрузки/дочерние предприятия/Billing/physical.parquet
+/Прочее/sostav_gr.xls
+/Выгрузки/дочерние предприятия/Billing/company.parquet
+/Прочее/samoobsled_2024.pdf
+/Прочее/otbor_k.pdf
+/Выгрузки/Логистика/customers.csv
+/Выгрузки/дочерние предприятия/Billing/full/customers.csv
+/Прочее/Координаты для связи с профильными структурными подразделениями_3.pdf
+/Документы партнеров/version-090924.pdf
+/Выгрузки/Логистика/logistics.csv
+/Выгрузки/дочерние предприятия/Billing/full/logistics.csv
+/Прочее/AICTE_Mandatory_Disclosure_2024_25.pdf
+/Прочее/П1149_21.05.2025.pdf
+/Прочее/sved_dohod_2023.pdf
+/Прочее/processing__agreement.pdf
+/Выгрузки/дочерние предприятия/Billing/subscribers.csv
+/Прочее/%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80_%D0%B8%D1%8E%D0%BB%D1%8C.docx
+/Прочее/soglasie_leadplan.pdf
+/Прочее/Р688.pdf
+/Прочее/Prot4_17.07.2025.pdf
+/Прочее/Prot1_17.10.2024.pdf
+/Прочее/Prot2_20.02.2025.pdf
+/Прочее/Prog_stud_conf_Dec_es_2024_rus.pdf
+/Прочее/5-05-20_US-59_27.12.2024.pdf
+/Прочее/%D0%9F1620_%D0%9F%D0%BB%D0%B0%D0%BD%20%D0%92%D0%A0%20%D0%BD%D0%B0%202021-2022%20%D1%83%D1%87.%D0%B3%D0%BE%D0%B4.pdf
+/Прочее/DSUStakeholdersFeedbackATR.pdf
+/Прочее/Otchet%202016.pdf
+/Прочее/03-5-01-005.pdf
+/Прочее/Prot3_11.03.2025.pdf
+/Прочее/%D0%9F%D0%A0%D0%9E%D0%93%D0%A0%D0%90%D0%9C%D0%9C%D0%90%20%D0%9C%D0%9D%D0%9F%D0%9A%20.pdf
+/Прочее/Protokol_6_06.09.2023.pdf
+/Прочее/Protokol_prez_N2.pdf
+/Прочее/spisok%20finalistov-1%20(1).docx
+/Прочее/Сведения о доходах проректоров директоров филиалов и зам главного бухгалтера ФГАОУ ВО ЮФУ 2021.xls
+/Прочее/Сведения о доходах проректоров директоров филиалов и зам. главного бухгалтера ФГАОУ ВО ЮФУ 2020.xls
+/Прочее/Реестровая выписка ГА 25.02.25_СПО.pdf
+/Прочее/UGC-Public-Self-Disclosure-document.pdf
+/Прочее/requisites.pdf
+/Прочее/П247.pdf
+/Выгрузки/дочерние предприятия/Employes/Мои бумажки/anketa_dms.txt
+/Прочее/Реестровая выписка л_22.08.25.pdf
+/Прочее/mat_mod.pdf
+/Выгрузки/дочерние предприятия/Employes/Мои бумажки/soglasie_na_obrabotku_pd.txt
+/Прочее/Telephone_Directory1.pdf
+/Прочее/incidents.json
+/Архив сканы/a/zza94a00/2063196920.tif
+/Прочее/spd.docx
+/Прочее/2.5.4.pdf
+/Прочее/informatika.pdf
+/Архив сканы/b/zzb77c00/2084396137_6138.tif
+/Выгрузки/Сайты/9599366860_51da11cda6_o.jpg
+/Прочее/Выписка из реестра ГА 06.05.01 06.05.02.pdf
+/Прочее/Реестровая выписка_29.05.29025.pdf
+/Выгрузки/Сайты/Доки/GlobalCriticalMineralsOutlook2024.pdf
+/Прочее/%D0%9F%D1%83%D0%B1%D0%BB%D0%B8%D1%87%D0%BD%D1%8B%D0%B9_%D0%BE%D1%82%D1%87%D1%91%D1%82_%D0%A2%D0%9A_%D0%AE%D0%A4%D0%A3_2024.pdf
+/Прочее/%D0%9F%D1%83%D0%B1%D0%BB%D0%B8%D1%87%D0%BD%D1%8B%D0%B9%20%D0%BE%D1%82%D1%87%D1%91%D1%82%20%D0%A2%D0%9A%20%D0%AE%D0%A4%D0%A3.pdf
+/Выгрузки/дочерние предприятия/Employes/Мои бумажки/zayavlenie_dostavka_oborudovaniya_domoi.txt
+/Прочее/d1e7a0684a9e51c599fb223264e96189.pdf
+/Прочее/Sred_ZPL_Adm_2016.pdf
+/Прочее/Protokol N3 2022.pdf
+/Прочее/Catalogue_of_UNG_Equipment_and_Expertise_for_External_users.pdf
+/Прочее/%D0%A0%D0%90%D0%A1_419-%D1%80%20%D0%B4%D0%B5%D0%BD%D1%8C%20%D0%B2%D1%8B%D0%BF%D1%83%D1%81%D0%BA%D0%BD%D0%B8%D0%BA%D0%B0.pdf
+/Прочее/Protokol_04_02_2021.pdf
+/Выгрузки/дочерние предприятия/Employes/Мои бумажки/zayavka_kompensaciya_interneta.txt
+/Прочее/%D0%A0502%20%D0%A4%D1%80%D0%BE%D0%BD%D1%82%D0%B8%D1%80%D1%8B%20%D0%BA%D0%B0%D1%80%D1%8C%D0%B5%D1%80%D1%8B.pdf
+/Прочее/Spanish%20course%20A.pdf
+/Выгрузки/дочерние предприятия/Employes/Мои бумажки/perepiska_email_dostavka_kresla.txt
+/Прочее/49PSMN519.pdf
+/Прочее/requirements.pdf
+/Выгрузки/дочерние предприятия/Employes/Мои бумажки/servisnaya_zayavka_vyezd_inzhenera.txt
+/Выгрузки/Сайты/Доки/FCC-12-9A1.pdf
+/Документы партнеров/rules.pdf
+/Прочее/chislen0603.pdf
+/Прочее/Protokol_0.pdf
+/Прочее/protokol_21.pdf
+/Прочее/AC_11082025.pdf
+/Прочее/sred_zp_adm_2017.pdf
+/Прочее/%D0%9F%D0%90%D0%9C%D0%AF%D0%A2%D0%9A%D0%90%20%D0%B4%D0%BB%D1%8F%20%D0%BF%D1%80%D0%B8%D0%B5%D0%B7%D0%B6%D0%B0%D1%8E%D1%89%D0%B8%D1%85%202025.pdf
+/Прочее/Prioritet_itogi.pdf
+/Прочее/Перечень документов.docx
+/Прочее/%D0%9C%D0%B5%D1%80%D0%BE%D0%BF%D1%80%D0%B8%D1%8F%D1%82%D0%B8%D1%8F_%D0%9D%D0%90%D0%9C_%D0%B2%D0%B5%D1%81%D0%BD%D0%B0_2022.pdf
+/Прочее/%D0%9F%D1%83%D0%B1%D0%BB%D0%B8%D1%87%D0%BD%D1%8B%D0%B9%20%D0%BE%D1%82%D1%87%D1%91%D1%82%202021.pdf
+/Прочее/%D0%A0%D0%90%D0%A1_128-%D0%A0%20%D0%97%D0%B0%D0%BA%D1%80%D1%8B%D1%82%D0%B8%D0%B5%20%D0%A8%D0%9C%D0%91%203.0.pdf
+/Выгрузки/дочерние предприятия/Employes/Мои бумажки/doverennost_na_poluchenie_posylki.txt
+/Прочее/42.pdf
+/Прочее/2025Правила%20приёма%202025.26.pdf
+/Прочее/السيرة الذاتية د. صبحي شرف عميد الكلية 13-3 - Copy.pdf
+/Прочее/Otchet_mezhdunarodnaya_deyatelnost_2016.pdf
+/Прочее/DSUFeedbackAnalysisReport.pdf
+/Прочее/Программа VIII  научного семинара Лаборатории экспериментальной лингвистики АГУ  Клиническая лингвистика.docx
+/Прочее/%D0%A0386.%20%D0%A7%D0%B5%D0%BB%D0%BE%D0%B2%D0%B5%D0%BA%20%D0%B2%20%D0%BC%D0%B8%D1%80%D0%B5%20%D0%98%D0%98.pdf
+/Прочее/2025-2.pdf
+/Выгрузки/дочерние предприятия/Employes/Мои бумажки/akt_priema_peredachi_rabochego_mesta.txt
+/Выгрузки/дочерние предприятия/Employes/Мои бумажки/zayavka_na_propusk_v_zhk.txt
+/Прочее/Otchet_2014_rus.pdf
+/Выгрузки/Сайты/page_406.html
+/Прочее/Media-Kit_KG_2020.pdf
+/Прочее/41.04.04.pdf
+/Выгрузки/Сайты/Доки/Privacy_policy_upd.pdf
+/Прочее/Договор.docx
+/Выгрузки/Сайты/page_446.html
+/Прочее/%D0%A0%D0%90%D0%A1_715-%D1%80%20HR.pdf
+/Прочее/Prikaz 601.pdf
+/Прочее/PravilaPriema_2025_VO_izm_24.01.2025.pdf
+/Прочее/protokol_25.pdf
+/Прочее/РУКОВОДСТВО_ПО_БРЕНДИНГУ_2025.pdf
+/Прочее/Spanish%20course%20B.pdf
+/Выгрузки/Сайты/95608055-14438121-image-a-35_1740579974663.jpg
+/Выгрузки/Сайты/95608931-14438121-image-a-60_1740580936889.jpg
+/Выгрузки/Сайты/95864105-14463995-image-a-61_1741175972370.jpg
+/Документы партнеров/politika_konfidencialnosti.pdf
+/Прочее/sved_o_d_r_2012-2014.docx
+/Архив сканы/a/zza27d00/2075165787.tif
+/Прочее/Highlights 18.pdf
+/Прочее/TA14_02.tif
+/Выгрузки/Сайты/Доки/Terms_of_service_upd.pdf
+/Прочее/4b708f12-9518-45cd-bac0-7b3ae2b4e78e.pdf
+/Прочее/%D0%9F%D0%9F_2025_19.01.2025_%D0%B8%D1%82%D0%BE%D0%B31.pdf
